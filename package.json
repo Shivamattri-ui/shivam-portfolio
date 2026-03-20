@@ -1,0 +1,26 @@
+{
+  "name": "shivam-portfolio",
+  "version": "1.0.0",
+  "description": "Shivam Attri - AEO & SEO Specialist Portfolio",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'Static HTML site - no build needed'",
+    "lint": "echo 'No linter configured for static HTML'",
+    "test": "echo 'No tests configured'"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Shivamattri-ui/shivam-portfolio"
+  },
+  "keywords": [
+    "portfolio",
+    "aeo",
+    "seo"
+  ],
+  "author": "Shivam Attri",
+  "license": "MIT",
+  "dependencies": {
+    "@vercel/speed-insights": "^2.0.0"
+  }
+}
